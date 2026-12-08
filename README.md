@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0896-monotonic-array) |
 | [1052-grumpy-bookstore-owner](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/1052-grumpy-bookstore-owner) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1672-richest-customer-wealth](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
 ## Linked List
 |  |
 | ------- |
@@ -127,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0242-valid-anagram) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
