@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0066-plus-one) |
 | [0239-sliding-window-maximum](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0643-maximum-average-subarray-i) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/0066-plus-one) |
 | [3870-count-commas-in-range](https://github.com/Prathamesh-Patil-git/LeetCode-Problems/tree/master/3870-count-commas-in-range) |
 ## Database
 |  |
